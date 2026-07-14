@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #030033;
+    margin-bottom: 30px;
+}
+
+.informacion {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+
+
+.card h3 {
+    color: #030033;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.card li {
+    margin-bottom: 10px;
+}
+
+.card p {
+    text-align: center;
+    color: #555;
+}
+
+.card {
+    width: 280px;
+    background-color: white;
+    border: 2px solid #030033;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    background-color: #030033;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.card:hover h3,
+.card:hover p,
+.card:hover li {
+    color: white;
+}
+
+.formulario {
+    width: 600px;
+    margin: auto;
+    background-color: white;
+    border: 2px solid #030033;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.formulario h3 {
+    text-align: center;
+    color: #030033;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #030033;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #030033;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+.terminos {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.terminos input {
+    width: auto;
+    margin-right: 10px;
+}
+
+.terminos label {
+    margin: 0;
+    font-weight: normal;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #030033;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1b1b6b;
+}
+
+@media(max-width:768px) {
+
+    .informacion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .formulario {
+        width: 90%;
+    }
+
+}

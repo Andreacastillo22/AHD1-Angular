@@ -1,0 +1,38 @@
+h2{
+ text-align: center ;
+ margin-top: 0;
+ color: white;
+padding: 15px;}
+p{
+    color: white;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.cursos-destacados{
+        background-color: #030033;
+        margin: 5px;
+        padding: 15px;
+
+}
+.instructores-destacados{
+            background-color: #030033;
+        margin: 5px;
+        padding: 15px;
+
+
+}
+
+.contenedor-cursos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contenedor-instructores{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}

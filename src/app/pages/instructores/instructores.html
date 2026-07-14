@@ -1,0 +1,8 @@
+<h2>INSTRUCTORES</h2>
+
+<div class="contenedor-instructores">
+  @for (instructor of instructores; track instructor.idInstructor) {
+    <app-instructor-card [instructor]="instructor">
+    </app-instructor-card>
+  }
+</div>

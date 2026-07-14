@@ -1,0 +1,135 @@
+:host{
+    display: block;
+    background-color: #030033;
+    min-height: 100vh;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;    margin: 5px;
+
+}
+
+
+
+h2{
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+
+/* Contenedor que pone formulario e información a la par */
+.contenedor-contacto{
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+
+/* Formulario */
+.formulario{
+    width: 500px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+.formulario h3{
+    text-align: center;
+    color: #030033;
+    margin-bottom: 20px;
+}
+
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #030033;
+}
+
+
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #030033;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+textarea{
+    height: 120px;
+    resize: none;
+}
+
+
+button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #030033;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button:hover{
+    background-color: #1b1b6b;
+}
+
+
+/* Información de contacto */
+.informacion-contacto{
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+.informacion-contacto h3{
+    text-align: center;
+    color: #030033;
+    margin-bottom: 20px;
+}
+
+
+.informacion-contacto p{
+    color: #333;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+
+/* Efecto hover en información */
+.informacion-contacto:hover{
+    transform: translateY(-8px);
+    transition: 0.3s;
+}
+
+
+/* Responsive */
+@media(max-width:768px){
+
+    .contenedor-contacto{
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .formulario,
+    .informacion-contacto{
+        width: 90%;
+    }
+
+}

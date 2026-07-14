@@ -1,0 +1,25 @@
+<app-banner></app-banner>
+
+<section class="cursos-destacados">
+    <h2>Cursos Destacados</h2>
+    <p>Los cursos mas destaacados de nuestra plataforma</p>
+
+    <div class="contenedor-cursos">
+        @for (curso of cursosDestacados; track curso.idCurso){
+        <app-curso-card [curso]="curso"></app-curso-card>
+        }
+    </div>
+
+</section>
+<section class="instructores-destacados">
+   <h2>Instructores Destacados</h2>
+   <p>Los instructores más destacados de nuestra plataforma</p>
+
+<div class="contenedor-instructores">
+    @for (instructor of instructoresDestacados; track instructor.idInstructor){
+        <app-instructor-card [instructor]="instructor"></app-instructor-card>
+    }
+</div>
+
+</section>
+<app-footer></app-footer>

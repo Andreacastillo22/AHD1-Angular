@@ -1,0 +1,10 @@
+<h2>CURSOS</h2>
+<div class="contenedor-cursos">
+
+   @for (curso of cursos; track curso.idCurso; let cont=$index){
+   <div class="contenedor-card">
+      <app-curso-card [curso]=" curso"></app-curso-card>
+   </div>
+   }
+</div>
+<!-- COMPONENTES PADRES E HIJOS -->
